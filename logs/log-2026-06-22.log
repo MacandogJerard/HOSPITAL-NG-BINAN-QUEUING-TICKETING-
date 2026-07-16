@@ -1,0 +1,1909 @@
+DEBUG - 2026-06-22 05:01:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:01:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:01:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:01:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:01:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:12:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:14:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:18:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:19:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:19:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:30:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:30:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:31:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:31:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:31:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:31:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:31:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:31:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:31:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:31:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:32:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:32:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:33:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:33:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:33:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:33:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:33:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:33:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:33:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:34:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-22 05:34:17 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\AuthController.php(34): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\AuthController->process()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\AuthController.php(34): CodeIgniter\BaseModel->first()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\AuthController->process()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:34:17 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: auth/process]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\AuthController.php(34): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->process()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:34:17 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:34:17 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:34:17 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:34:17 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:34:19 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:34:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:34:20 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:34:20 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:34:21 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:34:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:34:23 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:34:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-06-22 05:34:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-22 05:34:25 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:34:25 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:34:26 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:34:26 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:34:27 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\AuthController.php(34): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\AuthController->process()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\AuthController.php(34): CodeIgniter\BaseModel->first()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\AuthController->process()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:34:27 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: auth/process]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\AuthController.php(34): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->process()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:34:27 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:34:27 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-06-22 05:34:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-22 05:34:45 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\AuthController.php(34): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\AuthController->process()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(714): CodeIgniter\Model->doFirst()
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\AuthController.php(34): CodeIgniter\BaseModel->first()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\AuthController->process()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:34:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: auth/process]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(295): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(714): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\AuthController.php(34): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\AuthController->process()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuthController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:34:56 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:34:56 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:34:59 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:34:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:35:02 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:35:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:35:05 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:35:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:35:07 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:35:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:35:08 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:35:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:35:11 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:35:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:35:14 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:35:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:35:17 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:35:17 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:35:20 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:35:20 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:35:23 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:35:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:35:26 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:35:26 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:36:07 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:36:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:36:07 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:36:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-06-22 05:36:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-22 05:36:58 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:36:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/frontdesk_dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+ORDER BY `Tickets`.`type` DESC, `Tickets`.`ticket_id` ASC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:37:00 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:37:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/frontdesk_dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+ORDER BY `Tickets`.`type` DESC, `Tickets`.`ticket_id` ASC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:37:02 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:37:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/frontdesk_dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+ORDER BY `Tickets`.`type` DESC, `Tickets`.`ticket_id` ASC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-06-22 05:37:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 05:37:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-22 05:37:04 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:37:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/frontdesk_dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+ORDER BY `Tickets`.`type` DESC, `Tickets`.`ticket_id` ASC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:37:06 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:37:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/frontdesk_dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+ORDER BY `Tickets`.`type` DESC, `Tickets`.`ticket_id` ASC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(266): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getFrontDeskDashboardData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:37:07 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:37:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/get_all]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+ORDER BY `Tickets`.`created_date` DESC', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(284): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getAllData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:37:07 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:37:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:38:07 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:38:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:39:07 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:39:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:40:07 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:40:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:42:07 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:42:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:43:07 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-22 05:43:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(228): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-22 05:44:30 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(23): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->kiosk()
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#9 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(23): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->kiosk()
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#8 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2026-06-22 05:44:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: kiosk]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `Category`', [], false)
+ 3 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\QueueController.php(23): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->kiosk()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-06-22 08:20:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 08:20:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 08:20:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 08:20:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 08:20:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 08:20:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-22 08:20:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

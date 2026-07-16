@@ -1,0 +1,1724 @@
+DEBUG - 2026-06-29 00:34:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:34:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:34:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:34:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:35:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:35:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:36:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:36:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-06-29 00:37:49 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-29 00:37:49 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'hospital_queue'
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:37:51 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-29 00:37:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'hospital_queue'
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:37:53 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-29 00:37:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'hospital_queue'
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:37:55 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-29 00:37:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'hospital_queue'
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:37:57 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-29 00:37:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'hospital_queue'
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:37:59 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-29 00:37:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'hospital_queue'
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:01 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-29 00:38:01 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'hospital_queue'
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:03 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-29 00:38:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'hospital_queue'
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:05 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-29 00:38:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'hospital_queue'
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:07 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'hospital_queue', 3306, '', 0)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#4 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#7 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'hospital_queue' in C:\xampp\htdocs\hospital_queue\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\hospital_queue\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\hospital_queue\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets...', Array, false)
+#3 C:\xampp\htdocs\hospital_queue\app\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+#5 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+#6 C:\xampp\htdocs\hospital_queue\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\hospital_queue\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\hospital_queue\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\hospital_queue\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-06-29 00:38:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'hospital_queue'
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 3 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:09 --> Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:09 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 2 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:09 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 4 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:09 --> [Caused by] mysqli_sql_exception: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:11 --> Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 2 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 4 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:11 --> [Caused by] mysqli_sql_exception: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:13 --> Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 2 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:13 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 4 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:13 --> [Caused by] mysqli_sql_exception: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:15 --> Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 2 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:15 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 4 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:15 --> [Caused by] mysqli_sql_exception: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:17 --> Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:17 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 2 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:17 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 4 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:17 --> [Caused by] mysqli_sql_exception: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:19 --> Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 2 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:19 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 4 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:19 --> [Caused by] mysqli_sql_exception: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:21 --> Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 2 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:21 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 4 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:21 --> [Caused by] mysqli_sql_exception: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:23 --> Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 2 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:23 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 4 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:23 --> [Caused by] mysqli_sql_exception: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-29 00:38:25 --> Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:25 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+[Method: GET, Route: api/display_data]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 2 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:25 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 4 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 00:38:25 --> [Caused by] mysqli_sql_exception: Table 'hospital_queue.tickets' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = 1
+AND `Tickets`.`counter_number` = 1
+ORDER BY `Tickets`.`called_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Tickets`.*, `Category`.`name_en`
+FROM `Tickets`
+JOIN `Category` ON `Category`.`category_id` = `Tickets`.`category_id`
+WHERE `Tickets`.`status` = :Tickets.status:
+AND `Tickets`.`counter_number` = :Tickets.counter_number:
+ORDER BY `Tickets`.`called_at` DESC', [...], false)
+ 5 APPPATH\Controllers\QueueController.php(240): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\QueueController->getDisplayData()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\QueueController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-06-29 00:38:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:38:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:38:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:38:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:39:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:39:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:39:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:39:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:40:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:40:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:40:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:40:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:40:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:40:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:40:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:40:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:41:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:41:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:41:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:41:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:41:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:41:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:42:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:42:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 00:42:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:06:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:06:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:08:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:08:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:08:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:08:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:08:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:09:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:09:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:10:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:10:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:10:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:10:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:10:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:10:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:11:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:11:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:13:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:13:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:13:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:13:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:15:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:15:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:16:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:16:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:16:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:16:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:16:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:18:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:18:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:21:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:21:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:21:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:21:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:27:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:27:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:28:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:28:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:28:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:28:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:28:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:28:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:32:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 01:32:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:02:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:02:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:03:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:03:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:03:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:06:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:06:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:10:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:11:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:11:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:12:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:12:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:12:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:12:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:12:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:12:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:12:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:13:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:13:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:13:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:14:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:17:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:17:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:19:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:20:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:20:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:20:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:20:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:22:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:22:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:24:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:24:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:25:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:25:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:25:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:25:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:25:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:25:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:25:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:25:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:25:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:25:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:26:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:26:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:26:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:26:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:26:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:26:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:26:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:26:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:26:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:26:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:27:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:29:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:29:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:29:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:30:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:31:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:31:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:31:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:36:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:36:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:38:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:38:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 02:38:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 05:52:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 05:52:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-29 05:52:20 --> ErrorException: unlink(C:\xampp\htdocs\hospital_queue\writable\debugbar/debugbar_1782711867.884906.json): No such file or directory
+[Method: GET, Route: /]
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 82.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'unlink(C:\\xampp\\htdocs\\hospital_queue\\writable\\debugbar/debugbar_1782711867.884906.json): No such file or directory', 'C:\\xampp\\htdocs\\hospital_queue\\system\\Debug\\Toolbar\\Collectors\\History.php', 82)
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(82): unlink('C:\\xampp\\htdocs\\hospital_queue\\writable\\debugbar/debugbar_1782711867.884906.json')
+ 3 SYSTEMPATH\Debug\Toolbar.php(517): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles('1782712338.721107', 20)
+ 4 SYSTEMPATH\Debug\Toolbar.php(496): CodeIgniter\Debug\Toolbar->format([...], 'html')
+ 5 APPPATH\Config\Events.php(47): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(152): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(325): CodeIgniter\Events\Events::trigger('pre_system')
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-29 05:52:20 --> ErrorException: unlink(C:\xampp\htdocs\hospital_queue\writable\debugbar/debugbar_1782700789.736445.json): No such file or directory
+[Method: GET, Route: /]
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 82.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'unlink(C:\\xampp\\htdocs\\hospital_queue\\writable\\debugbar/debugbar_1782700789.736445.json): No such file or directory', 'C:\\xampp\\htdocs\\hospital_queue\\system\\Debug\\Toolbar\\Collectors\\History.php', 82)
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(82): unlink('C:\\xampp\\htdocs\\hospital_queue\\writable\\debugbar/debugbar_1782700789.736445.json')
+ 3 SYSTEMPATH\Debug\Toolbar.php(517): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles('1782712339.444121', 20)
+ 4 SYSTEMPATH\Debug\Toolbar.php(496): CodeIgniter\Debug\Toolbar->format([...], 'html')
+ 5 APPPATH\Config\Events.php(47): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(152): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(325): CodeIgniter\Events\Events::trigger('pre_system')
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-06-29 05:52:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 05:52:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 05:52:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 05:52:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 05:52:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 05:52:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-29 06:11:40 --> ErrorException: unlink(C:\xampp\htdocs\hospital_queue\writable\debugbar/debugbar_1782712627.026484.json): No such file or directory
+[Method: GET, Route: /]
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 82.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'unlink(C:\\xampp\\htdocs\\hospital_queue\\writable\\debugbar/debugbar_1782712627.026484.json): No such file or directory', 'C:\\xampp\\htdocs\\hospital_queue\\system\\Debug\\Toolbar\\Collectors\\History.php', 82)
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(82): unlink('C:\\xampp\\htdocs\\hospital_queue\\writable\\debugbar/debugbar_1782712627.026484.json')
+ 3 SYSTEMPATH\Debug\Toolbar.php(517): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles('1782713499.843705', 20)
+ 4 SYSTEMPATH\Debug\Toolbar.php(496): CodeIgniter\Debug\Toolbar->format([...], 'html')
+ 5 APPPATH\Config\Events.php(47): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(152): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(325): CodeIgniter\Events\Events::trigger('pre_system')
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-06-29 06:18:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:18:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:18:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:18:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:19:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:21:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:21:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:27:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-29 06:27:13 --> ErrorException: unlink(C:\xampp\htdocs\hospital_queue\writable\debugbar/debugbar_1782714086.083975.json): No such file or directory
+[Method: GET, Route: /]
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 82.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'unlink(C:\\xampp\\htdocs\\hospital_queue\\writable\\debugbar/debugbar_1782714086.083975.json): No such file or directory', 'C:\\xampp\\htdocs\\hospital_queue\\system\\Debug\\Toolbar\\Collectors\\History.php', 82)
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(82): unlink('C:\\xampp\\htdocs\\hospital_queue\\writable\\debugbar/debugbar_1782714086.083975.json')
+ 3 SYSTEMPATH\Debug\Toolbar.php(517): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles('1782714432.886122', 20)
+ 4 SYSTEMPATH\Debug\Toolbar.php(496): CodeIgniter\Debug\Toolbar->format([...], 'html')
+ 5 APPPATH\Config\Events.php(47): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(152): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(325): CodeIgniter\Events\Events::trigger('pre_system')
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-06-29 06:27:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:27:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:27:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:28:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:28:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:33:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:33:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:34:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:34:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:37:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:37:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:38:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:38:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:39:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:39:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:39:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:52:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:54:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 06:54:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:03:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:03:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:04:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:04:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:06:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:06:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:07:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:07:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:10:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:10:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:19:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:19:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:19:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:19:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:19:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:19:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-06-29 07:19:48 --> ErrorException: unlink(C:\xampp\htdocs\hospital_queue\writable\debugbar/debugbar_1782717013.109235.json): No such file or directory
+[Method: GET, Route: /]
+in SYSTEMPATH\Debug\Toolbar\Collectors\History.php on line 82.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'unlink(C:\\xampp\\htdocs\\hospital_queue\\writable\\debugbar/debugbar_1782717013.109235.json): No such file or directory', 'C:\\xampp\\htdocs\\hospital_queue\\system\\Debug\\Toolbar\\Collectors\\History.php', 82)
+ 2 SYSTEMPATH\Debug\Toolbar\Collectors\History.php(82): unlink('C:\\xampp\\htdocs\\hospital_queue\\writable\\debugbar/debugbar_1782717013.109235.json')
+ 3 SYSTEMPATH\Debug\Toolbar.php(517): CodeIgniter\Debug\Toolbar\Collectors\History->setFiles('1782717587.461349', 20)
+ 4 SYSTEMPATH\Debug\Toolbar.php(496): CodeIgniter\Debug\Toolbar->format([...], 'html')
+ 5 APPPATH\Config\Events.php(47): CodeIgniter\Debug\Toolbar->respond()
+ 6 SYSTEMPATH\Events\Events.php(152): CodeIgniter\Events\Events::Config\{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(325): CodeIgniter\Events\Events::trigger('pre_system')
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-06-29 07:19:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:19:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:19:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:19:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:19:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:20:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:20:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:20:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:20:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:20:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:20:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:20:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:20:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:20:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:20:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:20:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:20:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:21:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:21:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:21:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:21:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:21:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:32:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-06-29 07:33:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
